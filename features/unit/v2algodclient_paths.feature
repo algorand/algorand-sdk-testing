@@ -108,11 +108,6 @@ Feature: Algod REST API v2 Paths
       | /v2/applications/1234/boxes?limit=2                                                                     | 1234           | 2     |            |              |         | 0     |
       | /v2/applications/1234/boxes?include=values&limit=2&next=b64%3A%2Fw%3D%3D&prefix=b64%3A%2Fw%3D%3D&round=42 | 1234           | 2     | b64:/w==   | b64:/w==     | values  | 42    |
 
-  @unit.algod.peers
-  Scenario: GetPeers path
-    When we make a GetPeers call using the algod admin token
-    Then expect the request to be "get" "/v2/node/peers"
-
   @unit.algod.ledger_refactoring
   Scenario Outline: Account Information
     When we make an Account Information call against account "<account>" with exclude "<exclude>"

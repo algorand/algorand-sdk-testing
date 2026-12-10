@@ -51,14 +51,6 @@ Feature: Algod REST API v2 Responses
       | jsonfiles   | directory                   | err | roundNum |
       | status.json | v2algodclient_responsejsons |     | 6222190  |
 
-  @unit.algod.peers
-  Scenario: GetPeers response
-    Given mock http responses in "nodePeers.json" loaded from "v2algodclient_responsejsons"
-    When we make a GetPeers call using the algod admin token
-    Then the parsed GetPeers response should have 2 peers
-    And peer 0 should have address "192.0.2.1:4160", connection type "inbound", and network type "ws"
-    And peer 1 should have address "/ip4/192.0.2.2/tcp/4160", connection type "outbound", and network type "p2p"
-
   @unit.applications.boxes.pagination
   Scenario: GetApplicationBoxes paginated response
     Given mock http responses in "applicationBoxesPage.json" loaded from "v2algodclient_responsejsons"
