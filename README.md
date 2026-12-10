@@ -25,7 +25,6 @@ These reside in the [unit features directory](features/unit)
 | @unit.algod.heartbeat.msgp           | Algod REST API MessagePack Tests for block with heartbeat txn.                                                             |
 | @unit.algod.block_load               | Algod REST API Response Tests for a block with load and congestion tax.                                     |
 | @unit.algod.block_sha512             | Algod REST API Response Tests for a block with SHA-512 hashes.                                              |
-| @unit.algod.peers                    | Algod GetPeers (node peers) endpoint path and response tests.                                               |
 | @unit.blocklogs                      | Algod block logs REST API unit tests.                                                                       |
 | @unit.blocksummary                   | Algod / Indexer block REST API unit tests.                                                                  |
 | @unit.blocktxids                     | Algod block transactions REST API unit tests.                                                               |
