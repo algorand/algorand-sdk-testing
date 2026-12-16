@@ -100,7 +100,7 @@ Feature: Data factory transactions
       | rekeyedMsigDelegatedPayment     |
       | stateProof                      |
 
-  @unit.datafactory.msgpack
+  @unit.datafactory.msgpack @sksig
   Scenario Outline: Msgpack round trip with a salted-key signature (<file>, <scheme>)
     Given data factory transaction "<file>_<scheme>" loaded from "data_factory"
     When I decode the data factory txnBlob as a transaction
@@ -164,7 +164,7 @@ Feature: Data factory transactions
       | rekeyedLsigPayment              |
       | rekeyedMsigDelegatedPayment     |
 
-  @unit.datafactory.signing
+  @unit.datafactory.signing @sksig
   Scenario Outline: Signing with a salted-key signature (<file>, <scheme>)
     Given data factory transaction "<file>_<scheme>" loaded from "data_factory"
     When I decode the data factory txnBlob as a transaction
